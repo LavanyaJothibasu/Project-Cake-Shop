@@ -1,0 +1,380 @@
+/* ==== Nav Bar ==== */
+body {
+      font-family: 'Roboto', sans-serif;
+    }
+    .top-banner {
+      background-color: #895129;
+      color: white;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 5px 10px;
+    }
+    .navbar-custom {
+      background-color: #F9E9BE;
+      border-bottom: 1px solid #a57a42; 
+    }
+    .nav-link {
+      color: #000;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: #726C27;
+    }
+
+.custom-search-bar {
+  position: relative;
+  width: 200px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 35px 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+.icon-links {
+  display: flex;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 24px;
+  color: black;
+  text-decoration: none;
+}
+
+.icon:hover {
+  color: #8b5d1a; /* Optional hover color */
+}
+
+
+/* ==== Products Page ==== */
+.banner-section {
+  background: linear-gradient(to right, #511f6e, #d084dc);
+  padding: 60px 0;
+  color: white;
+}
+
+.banner-subtitle {
+  color: #f57c00;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.banner-title {
+  font-size: 35px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.banner-image {
+  max-height: 250px;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    text-align: center;
+    flex-direction: column;
+  }
+
+  .banner-img {
+    margin-top: 20px;
+  }
+}
+
+body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #F9E9BE;
+      color: #726C27;
+    }
+    .cake-grid {
+      padding: 40px 20px;
+      text-align: center;
+      color: #000;
+    }
+    .cake-title {
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: black;
+    }
+    .divider {
+      width: 15px;
+      height: 15px;
+      background-color: #895129;
+      margin: 0 auto 30px;
+      transform: rotate(45deg);
+    }
+    .cake-card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .cake-card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 160px;
+      object-fit: cover;
+    }
+    .cake-name {
+      margin-top: 10px;
+      font-weight: 500;
+    }
+.flavour-box {
+    background-color: #e4d4a7;
+}
+.flavour-btn {
+    background-color: #726C27;
+    color: white;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+.flavour-btn:hover {
+  background-color: #5c561f;
+}
+.card-img-top {
+   height: 200px;
+   object-fit: cover;
+}
+.fresh-cakes-section {
+   color: #000; /* Sets all text to black */
+}
+
+/* ==== About us ==== */
+
+.bg-brown {
+  background-color: #895129;
+  font-family: 'Roboto', sans-serif;
+}
+.about-section {
+  color: #000;
+}
+
+/* ==== Speciality Cakes==== */
+.text-brown {
+  color: black;
+}
+.border-outline{
+  border-color:#d3b46f !important;
+}
+
+.special-links a {
+  color: #726C27;
+  text-decoration: none;
+}
+
+.special-links a:hover {
+  color: #5e4b17;
+  text-decoration: underline;
+}
+
+.card-title{
+  text-align: center;
+}
+.cake-card {
+  background: #fff;
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+.cake-card .btn {
+  background-color: #726C27;
+  border: none;
+}
+
+.cake-card .btn:hover {
+  background-color: #5a541d;
+}
+
+
+/* ==== Login/Signup ==== */
+  .login-box {
+      max-width: 400px;
+      color: #000;
+    }
+  .form-control {
+      border: 1px solid #7b682f ;
+      border-radius: 0;
+      background: transparent;
+    }
+    .btn-login {
+      background-color: #7b682f;
+      color: white;
+    }
+    .social-icons i {
+      font-size: 20px;
+      margin: 0 10px;
+      cursor: pointer;
+    }
+    .login-divider {
+      border-top: 1px solid #999;
+      margin: 20px 0;
+    }
+
+.custom-login-images .login-img {
+  width: 90%;        /* Adjust size as needed */
+  max-width: 250px;  /* Optional max limit */
+  height: auto;
+  margin-bottom: 15px;
+ 
+}
+    .signup-box {
+      max-width: 400px;
+      color: #000;
+    }
+ 
+    .btn-signup {
+      background-color: #726c27;
+      color: white;
+    }
+
+    
+
+/* ==== Contact page ==== */
+
+.contact-us{
+  color: #000;
+}
+
+/* ==== Cart Page ==== */
+
+.custom-cart-box {
+  border: 1px solid #d3b46f;
+  background-color: #fae4b2;
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+.custom-cart-box .border-top,
+.custom-cart-box .border-bottom {
+  border-color:#d3b46f !important;
+}
+.custom-remove-link {
+  color: red;
+  text-decoration: none;
+  font-weight: 500;
+  }
+
+.custom-remove-link:hover {
+  text-decoration: underline;
+}
+
+.custom-qty-btn {
+  padding: 3px 10px;
+  border: 1px solid #000;
+  background: white;
+  font-weight: bold;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.custom-buy-btn {
+  background-color: #6e6e28;
+  color: white;
+  padding: 5px 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.custom-continue-btn {
+  background-color: #d9aeb2;
+  color: #000;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.custom-checkout-btn {
+  background-color: #6e6e28;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-left: 10px;
+}
+/* ==== Snacks Page ==== */
+
+.snacks-section {
+  background-color: #f6e7ba;
+  color: #000;
+}
+
+.snacks-divider {
+  width: 140px;
+  height: 1px;
+  background-color: #a67c52;
+  position: relative;
+}
+.snacks-divider::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background-color: #7b4a2f;
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.snack-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.snack-img {
+  width: 100%;
+  border-radius: 8px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.snack-body {
+  padding: 10px;
+  background-color: #fff;
+}
+
+.snack-title {
+  text-align: center;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.snack-price {
+  color: #5f4c00;
+  font-weight: 500;
+}
+
+.add-btn {
+  background-color: #6f5e2e;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.snacks-btn:hover {
+  background-color: #4a3f1e;
+}
